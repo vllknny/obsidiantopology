@@ -1,0 +1,10 @@
+{
+  "id": "vault-topology",
+  "name": "Vault Topology",
+  "version": "1.0.0",
+  "minAppVersion": "1.0.0",
+  "description": "Generate topological data from your vault's file paths, folder hierarchy, and link graph. Exports JSON, YAML, CSV, or Markdown with nodes, edges, clusters, and hub analysis.",
+  "author": "Vault Topology Plugin",
+  "authorUrl": "https://github.com/your-username/obsidian-vault-topology",
+  "isDesktopOnly": false
+}

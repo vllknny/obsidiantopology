@@ -1,0 +1,100 @@
+/* Vault Topology Plugin Styles */
+
+.topology-view {
+  padding: 0;
+  background: var(--background-primary);
+  height: 100%;
+  overflow-y: auto;
+}
+
+.topology-view .topology-header {
+  padding: 16px;
+  border-bottom: 1px solid var(--background-modifier-border);
+  font-family: var(--font-monospace);
+  font-size: 11px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--text-accent);
+}
+
+.topology-view .topology-stats-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 8px;
+  padding: 12px;
+}
+
+.topology-view .topology-stat-card {
+  background: var(--background-secondary);
+  border-radius: 6px;
+  padding: 10px;
+  border: 1px solid var(--background-modifier-border);
+}
+
+.topology-view .topology-stat-value {
+  font-size: 20px;
+  font-weight: 700;
+  font-family: var(--font-monospace);
+  color: var(--text-accent);
+}
+
+.topology-view .topology-stat-label {
+  font-size: 10px;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.topology-view .topology-section-title {
+  padding: 8px 12px 4px;
+  font-size: 10px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--text-accent);
+  font-family: var(--font-monospace);
+}
+
+.topology-view .topology-node-row {
+  display: grid;
+  grid-template-columns: 16px 1fr auto auto;
+  gap: 6px;
+  align-items: center;
+  padding: 3px 12px;
+  font-size: 11px;
+  font-family: var(--font-monospace);
+}
+
+.topology-view .topology-node-row:hover {
+  background: var(--background-modifier-hover);
+}
+
+.topology-view .topology-node-type-file {
+  color: var(--text-accent);
+}
+
+.topology-view .topology-node-type-folder {
+  color: var(--color-green);
+}
+
+.topology-view .topology-node-label {
+  color: var(--text-normal);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.topology-view .topology-node-links {
+  color: var(--text-muted);
+  font-size: 10px;
+}
+
+/* Cluster row */
+.topology-view .topology-cluster-row {
+  padding: 5px 12px;
+  margin: 2px 8px;
+  border-radius: 4px;
+  background: var(--background-secondary);
+  font-size: 11px;
+  border-left: 3px solid var(--text-accent);
+  font-family: var(--font-monospace);
+}
